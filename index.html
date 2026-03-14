@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NBT Decoder</title>
+    <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+    <h1>NBT Decoder</h1>
+    <div class="input-container">
+        <label for="base64Input">Base64 NBT String (GZip compressed):</label>
+        <textarea id="base64Input" placeholder="Paste your Base64 encoded NBT data here..."></textarea>
+        <div class="button-group">
+            <button onclick="decodeNBT()">Decode NBT</button>
+            <button class="secondary" onclick="clearOutput()">Clear</button>
+        </div>
+    </div>
+    <div id="output"></div>
+    <div id="stats" class="stats"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/pako@2.1.0/dist/pako.min.js"></script>
+    <script src="./assets/nbt.js"></script>
+</body>
+</html>
